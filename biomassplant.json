@@ -1,0 +1,1463 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.829283,
+          17.199235
+        ]
+      },
+      "properties": {
+        "id": 1,
+        "name": "บริษัท มิตรผลไบโอ-เพาเวอร์ (ภูหลวง) จำกัด โครงการ 2",
+        "province": "เลย",
+        "district": "วังสะพุง",
+        "subdistrict": "โคกขมิ้น",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.929936,
+          17.18499
+        ]
+      },
+      "properties": {
+        "id": 2,
+        "name": "บริษัท มิตรผลไบโอ - เพาเวอร์ (ภูหลวง) จำกัด (โครงการ 1)",
+        "province": "เลย",
+        "district": "วังสะพุง",
+        "subdistrict": "โคกขมิ้น",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.216984,
+          17.327394
+        ]
+      },
+      "properties": {
+        "id": 3,
+        "name": "บริษัท เอราวัณ เพาเวอร์ จำกัด",
+        "province": "หนองบัวลำภู",
+        "district": "นากลาง",
+        "subdistrict": "นากลาง",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.254263,
+          17.284684
+        ]
+      },
+      "properties": {
+        "id": 4,
+        "name": "บริษัท เอราวัณเพาเวอร์ จำกัด (โครงการ 1)",
+        "province": "หนองบัวลำภู",
+        "district": "นากลาง",
+        "subdistrict": "นากลาง",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.560009,
+          17.61605
+        ]
+      },
+      "properties": {
+        "id": 5,
+        "name": "บริษัท ไทยอุดรธานี เพาเวอร์ จำกัด",
+        "province": "อุดรธานี",
+        "district": "บ้านผือ",
+        "subdistrict": "คำบง",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.888788,
+          17.34053
+        ]
+      },
+      "properties": {
+        "id": 6,
+        "name": "บริษัท บัวสมหมายไบโอแมส จำกัด",
+        "province": "อุดรธานี",
+        "district": "เมืองอุดรธานี",
+        "subdistrict": "หนองนาคำ",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.851642,
+          17.479462
+        ]
+      },
+      "properties": {
+        "id": 7,
+        "name": "บริษัท น้ำตาลเกษตรผล จำกัด",
+        "province": "อุดรธานี",
+        "district": "กุมภวาปี",
+        "subdistrict": "ปะโค",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.865733,
+          17.607096
+        ]
+      },
+      "properties": {
+        "id": 8,
+        "name": "บริษัท ยู อาร์ ซี พาวเวอร์ จำกัด (1/1)",
+        "province": "อุดรธานี",
+        "district": "หนองหาน",
+        "subdistrict": "หนองเม็ก",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.863384,
+          17.537692
+        ]
+      },
+      "properties": {
+        "id": 9,
+        "name": "บริษัท โรงงานน้ำตาลทรายขาวเริ่มอุดม จำกัด",
+        "province": "อุดรธานี",
+        "district": "หนองหาน",
+        "subdistrict": "หนองสระปลา",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.063001,
+          17.197006
+        ]
+      },
+      "properties": {
+        "id": 10,
+        "name": "บริษัท นอร์ทอีสท์ กรีนเอนเนอร์จี จำกัด (1.2/0.99)",
+        "province": "สกลนคร",
+        "district": "เมืองสกลนคร",
+        "subdistrict": "พังขว้าง",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.349937,
+          17.228411
+        ]
+      },
+      "properties": {
+        "id": 11,
+        "name": "โรงไฟฟ้าชีวมวลบ้านหนองฮี (เดิมชื่อ อบจ.นครพนม)",
+        "province": "นครพนม",
+        "district": "ปลาปาก",
+        "subdistrict": "หนองฮี",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.694727,
+          16.597049
+        ]
+      },
+      "properties": {
+        "id": 12,
+        "name": "บริษัท สหเรือง จำกัด (โครงการ 1)",
+        "province": "มุกดาหาร",
+        "district": "เมืองมุกดาหาร",
+        "subdistrict": "บางทรายใหญ่",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.515818,
+          16.961296
+        ]
+      },
+      "properties": {
+        "id": 13,
+        "name": "บริษัท อีสานไบโอเพาเวอร์ จำกัด",
+        "province": "กาฬสินธุ์",
+        "district": "สามชัย",
+        "subdistrict": "สำราญ",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.687682,
+          16.570041
+        ]
+      },
+      "properties": {
+        "id": 14,
+        "name": "บริษัท อุตสาหกรรมน้ำตาลอีสาน จำกัด",
+        "province": "กาฬสินธุ์",
+        "district": "สามชัย",
+        "subdistrict": "สำราญ",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.57218,
+          16.313268
+        ]
+      },
+      "properties": {
+        "id": 15,
+        "name": "บริษัท กมลาไสย ไบโอเพาเวอร์ 2010 จำกัด",
+        "province": "กาฬสินธุ์",
+        "district": "กมลาไสย",
+        "subdistrict": "กมลาไสย",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.034819,
+          16.466471
+        ]
+      },
+      "properties": {
+        "id": 16,
+        "name": "บริษัท มิตรผล ไบโอ-เพาเวอร์ (กุฉินารายณ์) จำกัด เดิมชื่อ บริษัท น้ำตาลมิตรกาฬสินธุ์ จำกัด (โค",
+        "province": "กาฬสินธุ์",
+        "district": "กุฉินารายณ์",
+        "subdistrict": "สมสะอาด",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.051258,
+          16.448454
+        ]
+      },
+      "properties": {
+        "id": 17,
+        "name": "บริษัท มิตรผล ไบโอ-เพาเวอร์ (กาฬสินธุ์) จำกัด",
+        "province": "กาฬสินธุ์",
+        "district": "กุฉินารายณ์",
+        "subdistrict": "สมสะอาด",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.641584,
+          16.089224
+        ]
+      },
+      "properties": {
+        "id": 18,
+        "name": "บริษัท บัวสมหมาย จำกัด (โครงการ 1)",
+        "province": "ร้อยเอ็ด",
+        "district": "เมืองร้อยเอ็ด",
+        "subdistrict": "เหนือเมือง",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.676811,
+          15.967339
+        ]
+      },
+      "properties": {
+        "id": 19,
+        "name": "บริษัท สลักเพชร รีนิวเอเบิล เอ็นเนอร์ยี่ จำกัด",
+        "province": "ร้อยเอ็ด",
+        "district": "เมืองร้อยเอ็ด",
+        "subdistrict": "โนนตาล",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.781838,
+          15.614811
+        ]
+      },
+      "properties": {
+        "id": 20,
+        "name": "บริษัท ศรีแสงดาวไบโอเพาเวอร์ จำกัด",
+        "province": "ร้อยเอ็ด",
+        "district": "สุวรรณภูมิ",
+        "subdistrict": "สระคู",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.829458,
+          15.617073
+        ]
+      },
+      "properties": {
+        "id": 21,
+        "name": "บริษัท บัวสมหมายผลิตไฟฟ้า จำกัด (โครงการ 3)",
+        "province": "ร้อยเอ็ด",
+        "district": "เมืองร้อยเอ็ด",
+        "subdistrict": "เหนือเมือง",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.007938,
+          16.27642
+        ]
+      },
+      "properties": {
+        "id": 22,
+        "name": "บริษัท แอ๊ดวานซ์ คลีน เพาเวอร์ จำกัด (อ.โพนทอง)",
+        "province": "ร้อยเอ็ด",
+        "district": "โพนทอง",
+        "subdistrict": "วังสามัคคี",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.115537,
+          16.195248
+        ]
+      },
+      "properties": {
+        "id": 23,
+        "name": "บริษัท น้ำตาลวังขนาย จำกัด",
+        "province": "มหาสารคาม",
+        "district": "โกสุมพิสัย",
+        "subdistrict": "แก้งแก",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.814939,
+          16.760491
+        ]
+      },
+      "properties": {
+        "id": 24,
+        "name": "บริษัท โรงไฟฟ้าน้ำตาลขอนแก่น จำกัด โครงการ 1",
+        "province": "ขอนแก่น",
+        "district": "น้ำพอง",
+        "subdistrict": "น้ำพอง",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.807893,
+          16.634524
+        ]
+      },
+      "properties": {
+        "id": 25,
+        "name": "บริษัท แอ๊ดวานซ์ เอเชีย เพาเวอร์ แพลนท์ จำกัด",
+        "province": "ขอนแก่น",
+        "district": "น้ำพอง",
+        "subdistrict": "ม่วงหวาน",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.833726,
+          16.594017
+        ]
+      },
+      "properties": {
+        "id": 26,
+        "name": "บริษัท อัลไลแอนซ์ คลีน เพาเวอร์ จำกัด",
+        "province": "ขอนแก่น",
+        "district": "เมืองขอนแก่น",
+        "subdistrict": "โนนท่อน",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.62002,
+          15.854416
+        ]
+      },
+      "properties": {
+        "id": 27,
+        "name": "บริษัท พลพาวเวอร์ซัพพลาย จำกัด",
+        "province": "ขอนแก่น",
+        "district": "พล",
+        "subdistrict": "เก่างิ้ว",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.474417,
+          16.510726
+        ]
+      },
+      "properties": {
+        "id": 28,
+        "name": "บริษัท มิตรผล ไบโอ-เพาเวอร์ (ภูเวียง) จำกัด เดิมชื่อ น้ำตาลมิตรภูเวียง",
+        "province": "ขอนแก่น",
+        "district": "หนองเรือ",
+        "subdistrict": "หนองเรือ",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.457978,
+          16.50172
+        ]
+      },
+      "properties": {
+        "id": 29,
+        "name": "บริษัท มิตรผล ไบโอ-เพาเวอร์ (ภูเวียง) จำกัด",
+        "province": "ขอนแก่น",
+        "district": "หนองเรือ",
+        "subdistrict": "หนองเรือ",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.448585,
+          16.517481
+        ]
+      },
+      "properties": {
+        "id": 30,
+        "name": "บริษัท มิตรผล ไบโอ-เพาเวอร์ (ภูเวียง) จำกัด",
+        "province": "ขอนแก่น",
+        "district": "หนองเรือ",
+        "subdistrict": "หนองเรือ",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.11276,
+          16.483705
+        ]
+      },
+      "properties": {
+        "id": 31,
+        "name": "บริษัท มิตรผล ไบโอ-เพาเวอร์ จำกัด (โครงการ 1) เดิมชื่อ ภูเขียว ไบโอ-เอ็นเนอร์ยี",
+        "province": "ชัยภูมิ",
+        "district": "ภูเขียว",
+        "subdistrict": "โคกสะอาด",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.129199,
+          16.467941
+        ]
+      },
+      "properties": {
+        "id": 32,
+        "name": "บริษัท มิตรผล ไบโอ-เพาเวอร์ จำกัด (โครงการ 1) เดิมชื่อ ภูเขียว ไบโอ-เอ็นเนอร์ยี",
+        "province": "ชัยภูมิ",
+        "district": "ภูเขียว",
+        "subdistrict": "โคกสะอาด",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.103366,
+          16.470194
+        ]
+      },
+      "properties": {
+        "id": 33,
+        "name": "บริษัท มิตรผล ไบโอ-เพาเวอร์ จำกัด (โครงการ 1) เดิมชื่อ ภูเขียว ไบโอ-เอ็นเนอร์ยี",
+        "province": "ชัยภูมิ",
+        "district": "ภูเขียว",
+        "subdistrict": "โคกสะอาด",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.751102,
+          15.732389
+        ]
+      },
+      "properties": {
+        "id": 34,
+        "name": "บริษัท เคพี เอ็นเนอร์ยี่ กรุ๊ป จำกัด",
+        "province": "ชัยภูมิ",
+        "district": "หนองบัวระเหว",
+        "subdistrict": "หนองบัวระเหว",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.805116,
+          15.429264
+        ]
+      },
+      "properties": {
+        "id": 35,
+        "name": "บริษัท น้ำตาลระยอง จำกัด (SRY-N)",
+        "province": "ชัยภูมิ",
+        "district": "จัตุรัส",
+        "subdistrict": "บ้านขาม",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.267756,
+          15.723347
+        ]
+      },
+      "properties": {
+        "id": 36,
+        "name": "บริษัท อุตสาหกรรมอ่างเวียน จำกัด",
+        "province": "นครราชสีมา",
+        "district": "แก้งสนามนาง",
+        "subdistrict": "แก้งสนามนาง",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.406313,
+          15.650996
+        ]
+      },
+      "properties": {
+        "id": 37,
+        "name": "บริษัท บัวใหญ่ ไบโอ เพาเวอร์ จำกัด",
+        "province": "นครราชสีมา",
+        "district": "บัวใหญ่",
+        "subdistrict": "ด่านช้าง",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.406313,
+          15.608026
+        ]
+      },
+      "properties": {
+        "id": 38,
+        "name": "บริษัท บัวใหญ่ไบโอเพาเวอร์ จำกัด",
+        "province": "นครราชสีมา",
+        "district": "บัวใหญ่",
+        "subdistrict": "ด่านช้าง",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.443888,
+          15.125696
+        ]
+      },
+      "properties": {
+        "id": 39,
+        "name": "บริษัท อุตสาหกรรมโคราชจำกัด จำกัด (โครงการ1)",
+        "province": "นครราชสีมา",
+        "district": "พิมาย",
+        "subdistrict": "หนองระเวียง",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.45563,
+          15.093955
+        ]
+      },
+      "properties": {
+        "id": 40,
+        "name": "บริษัท อุตสาหกรรมโคราช จำกัด",
+        "province": "นครราชสีมา",
+        "district": "พิมาย",
+        "subdistrict": "หนองระเวียง",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.225484,
+          15.078083
+        ]
+      },
+      "properties": {
+        "id": 41,
+        "name": "บริษัท เจียเม้ง จำกัด",
+        "province": "นครราชสีมา",
+        "district": "เฉลิมพระเกียรติ",
+        "subdistrict": "หนองงูเหลือม",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.192606,
+          15.03953
+        ]
+      },
+      "properties": {
+        "id": 42,
+        "name": "บริษัท ยูดับบลิวซี โกเมน ไบโอแมส จำกัด (เดิมบริษัท ทีอาร์ซี คลีน เอ็นเนอร์ยี่ จำกัด)",
+        "province": "นครราชสีมา",
+        "district": "เมืองนครราชสีมา",
+        "subdistrict": "บ้านโพธ์",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.697089,
+          14.8966
+        ]
+      },
+      "properties": {
+        "id": 43,
+        "name": "บริษัท ยูนิ พาวเวอร์ เทค จำกัด",
+        "province": "นครราชสีมา",
+        "district": "สีคิ้ว",
+        "subdistrict": "สีคิ้ว",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.194955,
+          14.758116
+        ]
+      },
+      "properties": {
+        "id": 44,
+        "name": "บริษัท แอ๊ดวานซ์ อะโกร เพาเวอร์ แพลนท์ จำกัด (อ.โชคชัย)",
+        "province": "นครราชสีมา",
+        "district": "โชคชัย",
+        "subdistrict": "โชคชัย",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.152201,
+          14.503141
+        ]
+      },
+      "properties": {
+        "id": 45,
+        "name": "บริษัท ผลิตไฟฟ้าครบุรี จำกัด (KHB-F)",
+        "province": "นครราชสีมา",
+        "district": "ครบุรี",
+        "subdistrict": "จระเข้หิน",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.068121,
+          15.231651
+        ]
+      },
+      "properties": {
+        "id": 46,
+        "name": "บริษัท บุรีรัมย์พลังงาน จำกัด",
+        "province": "บุรีรัมย์",
+        "district": "คูเมือง",
+        "subdistrict": "หินเหล็กไฟ",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.374621,
+          14.759503
+        ]
+      },
+      "properties": {
+        "id": 47,
+        "name": "บริษัท แอ๊บโซลูท คลีน เอ็นจิเนียริ่ง แอนด์ เซอร์วิส จำกัด เดิมชื่อ บริษัท สตึกไบโอแมส จำกัด",
+        "province": "บุรีรัมย์",
+        "district": "สตึก",
+        "subdistrict": "ดอนมนต์",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.59303,
+          14.794839
+        ]
+      },
+      "properties": {
+        "id": 48,
+        "name": "บริษัท เวลล์ โคราช เอ็นเนอร์ยี่ จำกัด",
+        "province": "บุรีรัมย์",
+        "district": "หนองกี่",
+        "subdistrict": "เมืองไผ่",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.905951,
+          14.613678
+        ]
+      },
+      "properties": {
+        "id": 49,
+        "name": "บริษัท ศรีวัฒนา กรีนพาวเวอร์ จำกัด",
+        "province": "บุรีรัมย์",
+        "district": "เฉลิมพระเกียรติ",
+        "subdistrict": "อีสานเขต",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.102382,
+          14.611468
+        ]
+      },
+      "properties": {
+        "id": 50,
+        "name": "บริษัท ศรีเจริญไบโอเพาเวอร์ จำกัด",
+        "province": "บุรีรัมย์",
+        "district": "ประโคนชัย",
+        "subdistrict": "โคกมะขาม",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.593462,
+          14.90747
+        ]
+      },
+      "properties": {
+        "id": 51,
+        "name": "บริษัท มุ่งเจริญกรีนเพาเวอร์ จำกัด",
+        "province": "สุรินทร์",
+        "district": "เมืองสุรินทร์",
+        "subdistrict": "บุฤาษี",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.647585,
+          14.84767
+        ]
+      },
+      "properties": {
+        "id": 52,
+        "name": "บริษัท มุ่งเจริญ ไบโอแมส จำกัด",
+        "province": "สุรินทร์",
+        "district": "เมืองสุรินทร์",
+        "subdistrict": "ราม",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.260083,
+          14.618404
+        ]
+      },
+      "properties": {
+        "id": 53,
+        "name": "บริษัท แอ๊ดวานซ์ อะโกร เพาเวอร์ แพลนท์ จำกัด (อ.ปราสาท)",
+        "province": "สุรินทร์",
+        "district": "ปราสาท",
+        "subdistrict": "ตานี",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.342142,
+          14.578699
+        ]
+      },
+      "properties": {
+        "id": 54,
+        "name": "บริษัท ไฟฟ้าสุรินทร์ จำกัด",
+        "province": "สุรินทร์",
+        "district": "ปราสาท",
+        "subdistrict": "ตาปรือ",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.343481,
+          14.628522
+        ]
+      },
+      "properties": {
+        "id": 55,
+        "name": "บริษัท ไฟฟ้าสุรินทร์ จำกัด",
+        "province": "สุรินทร์",
+        "district": "ปราสาท",
+        "subdistrict": "ตาปรือ",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.713414,
+          14.895228
+        ]
+      },
+      "properties": {
+        "id": 56,
+        "name": "บริษัท ตั้งแซเยี้ยง กรีนเพาเวอร์ จำกัด",
+        "province": "ศรีสะเกษ",
+        "district": "โนนคูณ",
+        "subdistrict": "โนนค้อ",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.779517,
+          15.038364
+        ]
+      },
+      "properties": {
+        "id": 57,
+        "name": "บริษัท ก้าวหน้าเพาเวอร์ซัพพลาย จำกัด (โครงการ 1)",
+        "province": "อุบลราชธานี",
+        "district": "สำโรง",
+        "subdistrict": "สำโรง",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.347093,
+          15.163805
+        ]
+      },
+      "properties": {
+        "id": 58,
+        "name": "บริษัท อัลไลแอนซ์ คลีน เพาเวอร์ จำกัด 2",
+        "province": "อุบลราชธานี",
+        "district": "สิรินธร",
+        "subdistrict": "ฝางคำ",
+        "region": "อีสาน"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.092661,
+          15.04754
+        ]
+      },
+      "properties": {
+        "id": 59,
+        "name": "บริษัท อุตสาหกรรมน้ำตาล ทีเอ็น จำกัด",
+        "province": "ลพบุรี",
+        "district": "ท่าหลวง",
+        "subdistrict": "แก่งผักกูด",
+        "region": "กลาง"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6768,
+          15.424194
+        ]
+      },
+      "properties": {
+        "id": 60,
+        "name": "บริษัท เอพลัส พาวเวอร์ จำกัด",
+        "province": "ลพบุรี",
+        "district": "หนองม่วง",
+        "subdistrict": "ดงดินแดง",
+        "region": "กลาง"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.462839,
+          14.896748
+        ]
+      },
+      "properties": {
+        "id": 61,
+        "name": "บริษัท เอสเอ็มที ไบโอแมส จำกัด",
+        "province": "ลพบุรี",
+        "district": "ท่าวุ้ง",
+        "subdistrict": "เขาสมอคอน",
+        "region": "กลาง"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.072011,
+          14.829782
+        ]
+      },
+      "properties": {
+        "id": 62,
+        "name": "บริษัท ทรูเอ็นเนอร์จี เพาเวอร์ ลพบุรี จำกัด",
+        "province": "ลพบุรี",
+        "district": "พัฒนานิคม",
+        "subdistrict": "หนองบัว",
+        "region": "กลาง"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.079498,
+          14.824268
+        ]
+      },
+      "properties": {
+        "id": 63,
+        "name": "บริษัท เอเวอร์กรีน พลัส จำกัด",
+        "province": "ลพบุรี",
+        "district": "พัฒนานิคม",
+        "subdistrict": "หนองบัว",
+        "region": "กลาง"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.358695,
+          14.86262
+        ]
+      },
+      "properties": {
+        "id": 64,
+        "name": "บริษัท น้ำตาลสิงห์บุรี จำกัด",
+        "province": "สิงห์บุรี",
+        "district": "บางระจัน",
+        "subdistrict": "ไม้ดัด",
+        "region": "กลาง"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.357646,
+          14.862113
+        ]
+      },
+      "properties": {
+        "id": 65,
+        "name": "บริษัท น้ำตาลสิงห์บุรี จำกัด",
+        "province": "สิงห์บุรี",
+        "district": "บางระจัน",
+        "subdistrict": "ไม้ดัด",
+        "region": "กลาง"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.017691,
+          15.236023
+        ]
+      },
+      "properties": {
+        "id": 66,
+        "name": "บริษัท บีเอ็มพี เอ็นเนอร์ยี่ จำกัด (มหาชน)",
+        "province": "ชัยนาท",
+        "district": "วัดสิงห์",
+        "subdistrict": "มะขามเฒ่า",
+        "region": "กลาง"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.04887,
+          15.214143
+        ]
+      },
+      "properties": {
+        "id": 67,
+        "name": "บริษัท บีเอ็มพี เอ็นเนอร์ยี่ จำกัด (มหาชน)(เดิมบริษัท ไบโอแมส เพาเวอร์ จำกัด)",
+        "province": "ชัยนาท",
+        "district": "วัดสิงห์",
+        "subdistrict": "มะขามเฒ่า",
+        "region": "กลาง"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.771096,
+          14.973319
+        ]
+      },
+      "properties": {
+        "id": 68,
+        "name": "บริษัท เอเชีย กรีน เพาเวอร์ จำกัด",
+        "province": "ชัยนาท",
+        "district": "เนินขาม",
+        "subdistrict": "สุขเดือนห้า",
+        "region": "กลาง"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.712873,
+          14.894974
+        ]
+      },
+      "properties": {
+        "id": 69,
+        "name": "บริษัท มิตรผล ไบโอ-พาวเวอร์ (ด่านช้าง) จำกัด โครงการ 2 เดิมชื่อ บริษัท ด่านช้าง ไบโอ-เอ็นเนอร์",
+        "province": "สุพรรณบุรี",
+        "district": "ด่านช้าง",
+        "subdistrict": "หนองมะค่าโมง",
+        "region": "กลาง"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.711458,
+          14.885399
+        ]
+      },
+      "properties": {
+        "id": 70,
+        "name": "บริษัท มิตรผล ไบโอ-เพาเวอร์ (ด่านช้าง) จำกัด (โครงการ 1) เดิมชื่อ บริษัท ด่านช้าง ไบโอ-เอ็นเนอร์",
+        "province": "สุพรรณบุรี",
+        "district": "ด่านช้าง",
+        "subdistrict": "หนองมะค่าโมง",
+        "region": "กลาง"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.707212,
+          14.875824
+        ]
+      },
+      "properties": {
+        "id": 71,
+        "name": "บริษัท มิตรผล ไบโอ-เพาเวอร์ (ด่านช้าง) จำกัด (โครงการ 1) เดิมชื่อ บริษัท ด่านช้าง ไบโอ-เอ็นเนอร์",
+        "province": "สุพรรณบุรี",
+        "district": "ด่านช้าง",
+        "subdistrict": "หนองมะค่าโมง",
+        "region": "กลาง"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.099457,
+          14.718066
+        ]
+      },
+      "properties": {
+        "id": 72,
+        "name": "บริษัท ทิพย์สุพรรณบุรี ไบโอเอนเนอยี่ จำกัด",
+        "province": "สุพรรณบุรี",
+        "district": "สามชุก",
+        "subdistrict": "ย่านยาว",
+        "region": "กลาง"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.912946,
+          14.511147
+        ]
+      },
+      "properties": {
+        "id": 73,
+        "name": "บริษัท อู่ทองไบโอแมส จำกัด",
+        "province": "สุพรรณบุรี",
+        "district": "อู่ทอง",
+        "subdistrict": "พลับพลาไชย",
+        "region": "กลาง"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.91257,
+          14.514429
+        ]
+      },
+      "properties": {
+        "id": 74,
+        "name": "บริษัท อู่ทองไบโอแมส จำกัด",
+        "province": "สุพรรณบุรี",
+        "district": "อู่ทอง",
+        "subdistrict": "พลับพลาไชย",
+        "region": "กลาง"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.899752,
+          14.420859
+        ]
+      },
+      "properties": {
+        "id": 75,
+        "name": "บริษัท น้ำตาลรีไฟน์ชัยมงคล จำกัด",
+        "province": "สุพรรณบุรี",
+        "district": "อู่ทอง",
+        "subdistrict": "หนองโอ่ง",
+        "region": "กลาง"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.851525,
+          14.325199
+        ]
+      },
+      "properties": {
+        "id": 76,
+        "name": "บริษัท อู่ทองกรีนพาวเวอร์ จำกัด",
+        "province": "สุพรรณบุรี",
+        "district": "อู่ทอง",
+        "subdistrict": "จรเข้สามพัน",
+        "region": "กลาง"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.225861,
+          14.29627
+        ]
+      },
+      "properties": {
+        "id": 77,
+        "name": "บริษัท เดชา ไบโอกรีน จำกัด (เดิมสาลี ไบโอแมส จำกัด)",
+        "province": "สุพรรณบุรี",
+        "district": "บางปลาม้า",
+        "subdistrict": "สาลี",
+        "region": "กลาง"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.703993,
+          14.545056
+        ]
+      },
+      "properties": {
+        "id": 78,
+        "name": "บริษัท เพาเวอร์พรอสเพค จำกัด",
+        "province": "อยุธยา",
+        "district": "ท่าเรือ",
+        "subdistrict": "ศาลาลอย",
+        "region": "กลาง"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.908924,
+          14.389616
+        ]
+      },
+      "properties": {
+        "id": 79,
+        "name": "บริษัท สุเพิร์บ พาวเวอร์ จำกัด",
+        "province": "สระบุรี",
+        "district": "หนองแค",
+        "subdistrict": "โคกแย้",
+        "region": "กลาง"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.097882,
+          14.817097
+        ]
+      },
+      "properties": {
+        "id": 80,
+        "name": "บริษัท น้ำตาลสระบุรี จำกัด",
+        "province": "สระบุรี",
+        "district": "วังม่วง",
+        "subdistrict": "คำพราน",
+        "region": "กลาง"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.115756,
+          14.819566
+        ]
+      },
+      "properties": {
+        "id": 81,
+        "name": "บริษัท น้ำตาลสระบุรี จำกัด",
+        "province": "สระบุรี",
+        "district": "วังม่วง",
+        "subdistrict": "คำพราน",
+        "region": "กลาง"
+      }
+    }
+  ]
+}
